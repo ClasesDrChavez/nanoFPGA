@@ -1,0 +1,52 @@
+# --- Gowin FPGA / Tang Nano 9K ---
+# Archivos generados automáticamente por síntesis y PnR
+impl/
+pnr/
+gwsynthesis/
+gwsynlog/
+gwlog/
+output_files/
+simulation/
+temp/
+tmp/
+cache/
+db/
+*.db
+*.adb
+*.rpt
+*.log
+*.jou
+*.dmp
+*.lst
+*.map
+*.mrp
+*.srr
+*.srp
+*.svf
+*.vme
+*.fs
+*.fsFile
+*.fsdb
+*.fsdir
+
+# Bitstreams y archivos de programación
+*.fs
+*.bin
+*.hex
+*.jed
+
+# Archivos temporales del IDE
+*.bak
+*.tmp
+*.cache
+*.lock
+*.user
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Python o scripts auxiliares
+__pycache__/
+*.pyc
