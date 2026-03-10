@@ -1,0 +1,2 @@
+# nanoFPGA
+Síntesis de hardware
